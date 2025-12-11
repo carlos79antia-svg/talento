@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Talento Tech Oriente - Formación Tecnológica Gratuita</title>
+    <meta name="description"
+        content="Programa gratuito de formación en tecnología del MinTIC. Bootcamps intensivos en desarrollo web, IA, análisis de datos, blockchain, cloud y ciberseguridad.">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+    <div class="background-container"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>Talento Tech</h2>
+                <span>Oriente</span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#inicio" class="nav-link">Inicio</a></li>
+                <li><a href="#sobre" class="nav-link">Sobre Nosotros</a></li>
+                <li><a href="#programas" class="nav-link">Programas</a></li>
+                <li><a href="#beneficios" class="nav-link">Beneficios</a></li>
+                <li><a href="#registro" class="nav-link btn-nav">Inscríbete</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Transforma tu Futuro con <span class="gradient-text">Tecnología</span></h1>
+            <p class="hero-subtitle">Bootcamps gratuitos e intensivos en las tecnologías más demandadas del mercado</p>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <h3>159</h3>
+                    <p>Horas de Formación</p>
+                </div>
+                <div class="stat-item">
+                    <h3>100%</h3>
+                    <p>Gratuito</p>
+                </div>
+                <div class="stat-item">
+                    <h3>6</h3>
+                    <p>Programas Disponibles</p>
+                </div>
+            </div>
+            <a href="#registro" class="cta-button hero-cta">
+                <span>Comienza Ahora</span>
+                <div class="btn-glow"></div>
+            </a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="sobre" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2>Sobre Talento Tech Oriente</h2>
+                <p>Impulsando el talento digital en la región</p>
+            </div>
+            <div class="about-content">
+                <div class="about-card glass-card">
+                    <div class="about-icon"><i class="fas fa-graduation-cap"></i></div>
+                    <h3>Programa MinTIC</h3>
+                    <p>Talento Tech es una iniciativa del Ministerio de Tecnologías de la Información y las
+                        Comunicaciones de Colombia, diseñada para cerrar la brecha digital y formar profesionales en
+                        tecnología.</p>
+                </div>
+                <div class="about-card glass-card">
+                    <div class="about-icon"><i class="fas fa-star"></i></div>
+                    <h3>Formación de Calidad</h3>
+                    <p>Bootcamps intensivos de 3 meses con certificación oficial, acceso a herramientas líderes como
+                        AWS, Google Cloud, Microsoft Azure, GitHub y Cisco.</p>
+                </div>
+                <div class="about-card glass-card">
+                    <div class="about-icon"><i class="fas fa-rocket"></i></div>
+                    <h3>Oportunidades Reales</h3>
+                    <p>Prepárate para ingresar al mercado laboral tecnológico con habilidades prácticas y demandadas por
+                        las empresas más innovadoras.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Programs Section -->
+    <section id="programas" class="programs">
+        <div class="container">
+            <div class="section-header">
+                <h2>Nuestros Programas</h2>
+                <p>Elige el bootcamp que transformará tu carrera</p>
+            </div>
+            <div class="programs-grid">
+                <div class="program-card glass-card">
+                    <div class="program-icon"><i class="fas fa-laptop-code"></i></div>
+                    <h3>Full Stack Web</h3>
+                    <p>Desarrollo completo de aplicaciones web, desde el frontend hasta la gestión de bases de datos.
+                    </p>
+                    <ul class="program-skills">
+                        <li>HTML, CSS, JavaScript</li>
+                        <li>React, Node.js</li>
+                        <li>Bases de datos SQL/NoSQL</li>
+                    </ul>
+                </div>
+                <div class="program-card glass-card">
+                    <div class="program-icon"><i class="fas fa-brain"></i></div>
+                    <h3>Inteligencia Artificial</h3>
+                    <p>Machine Learning, procesamiento de lenguaje natural y tecnologías de IA aplicadas.</p>
+                    <ul class="program-skills">
+                        <li>Python, TensorFlow</li>
+                        <li>Machine Learning</li>
+                        <li>NLP y Deep Learning</li>
+                    </ul>
+                </div>
+                <div class="program-card glass-card">
+                    <div class="program-icon"><i class="fas fa-chart-line"></i></div>
+                    <h3>Análisis de Datos</h3>
+                    <p>Extrae insights valiosos de grandes conjuntos de datos con herramientas profesionales.</p>
+                    <ul class="program-skills">
+                        <li>SQL, Python, R</li>
+                        <li>Power BI, Tableau</li>
+                        <li>Visualización de datos</li>
+                    </ul>
+                </div>
+                <div class="program-card glass-card">
+                    <div class="program-icon"><i class="fas fa-link"></i></div>
+                    <h3>Blockchain</h3>
+                    <p>Tecnología de transacciones seguras y descentralizadas, Web3 y contratos inteligentes.</p>
+                    <ul class="program-skills">
+                        <li>Solidity, Ethereum</li>
+                        <li>Smart Contracts</li>
+                        <li>Web3 y DApps</li>
+                    </ul>
+                </div>
+                <div class="program-card glass-card">
+                    <div class="program-icon"><i class="fas fa-cloud"></i></div>
+                    <h3>Arquitectura Cloud</h3>
+                    <p>Diseña y gestiona entornos cloud escalables y eficientes en las principales plataformas.</p>
+                    <ul class="program-skills">
+                        <li>AWS, Azure, GCP</li>
+                        <li>Kubernetes, Docker</li>
+                        <li>DevOps y CI/CD</li>
+                    </ul>
+                </div>
+                <div class="program-card glass-card">
+                    <div class="program-icon"><i class="fas fa-shield-alt"></i></div>
+                    <h3>Ciberseguridad</h3>
+                    <p>Protección de redes, gestión de incidentes, criptografía y defensa contra ciberataques.</p>
+                    <ul class="program-skills">
+                        <li>Ethical Hacking</li>
+                        <li>Seguridad de redes</li>
+                        <li>Gestión de incidentes</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section id="beneficios" class="benefits">
+        <div class="container">
+            <div class="section-header">
+                <h2>¿Por Qué Talento Tech?</h2>
+                <p>Ventajas que marcan la diferencia</p>
+            </div>
+            <div class="benefits-grid">
+                <div class="benefit-item">
+                    <div class="benefit-icon"><i class="fas fa-check-circle"></i></div>
+                    <h3>100% Gratuito</h3>
+                    <p>Sin costos de matrícula ni mensualidades</p>
+                </div>
+                <div class="benefit-item">
+                    <div class="benefit-icon"><i class="fas fa-trophy"></i></div>
+                    <h3>Certificación Oficial</h3>
+                    <p>Certificado avalado por MinTIC</p>
+                </div>
+                <div class="benefit-item">
+                    <div class="benefit-icon"><i class="fas fa-globe"></i></div>
+                    <h3>Modalidad Flexible</h3>
+                    <p>Virtual, presencial o híbrida</p>
+                </div>
+                <div class="benefit-item">
+                    <div class="benefit-icon"><i class="fas fa-bolt"></i></div>
+                    <h3>Formación Intensiva</h3>
+                    <p>3 meses para cambiar tu vida</p>
+                </div>
+                <div class="benefit-item">
+                    <div class="benefit-icon"><i class="fas fa-tools"></i></div>
+                    <h3>Herramientas Premium</h3>
+                    <p>Acceso a AWS, Azure, GitHub y más</p>
+                </div>
+                <div class="benefit-item">
+                    <div class="benefit-icon"><i class="fas fa-users"></i></div>
+                    <h3>Prioridad Inclusiva</h3>
+                    <p>Enfoque en mujeres y poblaciones rurales</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Registration Section -->
+    <section id="registro" class="registration">
+        <div class="container">
+            <div class="registration-content glass-card">
+                <h2>¿Listo para Comenzar?</h2>
+                <p class="registration-subtitle">Únete a más de 113,000 colombianos que están transformando su futuro
+                    con tecnología</p>
+                <div class="registration-requirements">
+                    <h3>Requisitos:</h3>
+                    <ul>
+                        <li>✓ Ser ciudadano colombiano mayor de 18 años</li>
+                        <li>✓ Tener acceso a computador o dispositivo móvil con internet</li>
+                        <li>✓ Disponibilidad de hasta 10 horas semanales</li>
+                        <li>✓ Aprobar prueba de habilidades digitales</li>
+                    </ul>
+                </div>
+                <a href="https://talentotech.gov.co" target="_blank" class="cta-button registration-cta">
+                    <span>Inscríbete Ahora</span>
+                    <div class="btn-glow"></div>
+                </a>
+                <p class="registration-note">Prioridad para mujeres, población rural y estratos 1, 2 y 3</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Talento Tech Oriente</h3>
+                    <p>Formación tecnológica gratuita para la región oriental de Colombia</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Enlaces Rápidos</h4>
+                    <ul>
+                        <li><a href="#inicio">Inicio</a></li>
+                        <li><a href="#sobre">Sobre Nosotros</a></li>
+                        <li><a href="#programas">Programas</a></li>
+                        <li><a href="#beneficios">Beneficios</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contacto</h4>
+                    <p>Email: info@talentotechoriente.com</p>
+                    <p>Web: talentotech.gov.co</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Talento Tech Oriente - MinTIC Colombia. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- VAPI AI Assistant Widget -->
+    <vapi-widget public-key="86d845a4-c098-4bf3-bbfa-e9e107cd96de" assistant-id="828d0c17-f513-48a5-8963-fc8c15ed5017"
+        mode="voice" theme="dark" base-bg-color="#0a0f19" accent-color="#14B8A6" cta-button-color="#14B8A6"
+        cta-button-text-color="#000000" border-radius="large" size="full" position="bottom-right"
+        title="Asistente Virtual Talento Tech" start-button-text="Iniciar Conversación" end-button-text="Finalizar"
+        chat-first-message="¡Hola! Soy tu asistente virtual de Talento Tech Oriente. ¿En qué puedo ayudarte hoy? Puedo responder preguntas sobre requisitos, programas disponibles y el proceso de inscripción."
+        chat-placeholder="Escribe tu mensaje..." voice-show-transcript="true" consent-required="true"
+        consent-title="Términos y Condiciones"
+        consent-content="Al hacer clic en &quot;Aceptar&quot; y cada vez que interactúo con este asistente de IA, doy mi consentimiento para la grabación, almacenamiento y compartición de mis comunicaciones con proveedores de servicios de terceros, según lo descrito en nuestros Términos de Servicio."
+        consent-storage-key="vapi_widget_consent">
+    </vapi-widget>
+
+    <!-- VAPI Script -->
+    <script src="https://unpkg.com/@vapi-ai/client-sdk-react/dist/embed/widget.umd.js" async type="text/javascript">
+    </script>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
